@@ -1,0 +1,20 @@
+{
+  "model": "resnet18",
+  "mode": "probe",
+  "depth": 1,
+  "head": "linear",
+  "fraction": 1.0,
+  "seed": 2027,
+  "folds": 5,
+  "fold": 5,
+  "epochs": 20,
+  "batch_size": 32,
+  "accum": 1,
+  "lr": 0.002,
+  "backbone_lr": 0.0001,
+  "amp": false,
+  "smoke": false,
+  "dataset_hash": "4052feafae0f0dcf697debcb238f5584b3dbcc55c027d57402db541ada6b6dab",
+  "weights_hash": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "device": "cuda"
+}

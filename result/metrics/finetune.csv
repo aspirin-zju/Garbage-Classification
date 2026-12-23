@@ -1,0 +1,7 @@
+﻿mode,epoch,correct,accuracy_pct
+full,9,126,96.92
+partial1,9,127,97.69
+partial2,5,126,96.92
+partial3,10,125,96.15
+probe,8,122,93.85
+scratch,19,108,83.08

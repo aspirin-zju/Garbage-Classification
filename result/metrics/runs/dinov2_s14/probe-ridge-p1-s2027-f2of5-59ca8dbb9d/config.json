@@ -1,0 +1,20 @@
+{
+  "model": "dinov2_s14",
+  "mode": "probe",
+  "depth": 1,
+  "head": "ridge",
+  "fraction": 1.0,
+  "seed": 2027,
+  "folds": 5,
+  "fold": 2,
+  "epochs": 20,
+  "batch_size": 32,
+  "accum": 1,
+  "lr": 0.002,
+  "backbone_lr": 0.0001,
+  "amp": false,
+  "smoke": false,
+  "dataset_hash": "4052feafae0f0dcf697debcb238f5584b3dbcc55c027d57402db541ada6b6dab",
+  "weights_hash": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+  "device": "cuda"
+}

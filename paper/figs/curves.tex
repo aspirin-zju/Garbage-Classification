@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+\useasboundingbox (0,-1.72) rectangle (8.35,3.35);
+\pgfplotsset{cp/.style={paperaxis, anchor=south west, width=2.95cm, height=2.9cm, xmin=.5, xmax=20.5, xtick={1,10,20}, xlabel={训练轮次}, title style={at={(0,1)},anchor=south west,xshift=-2pt}, every axis plot/.append style={line width=.9pt, mark repeat=4}}}
+\begin{axis}[cp, at={(1.05cm,0)}, ymode=log, ymin=.001, ymax=5, ylabel={训练损失（对数轴）}, title={(a) 训练损失}, legend to name=strleg, legend columns=2, legend style={column sep=6pt}]
+\addplot[cB, mark=diamond*, mark size=1.9pt] table[x=epoch,y=loss]{figs/curve_scratch.dat};
+\addplot[ink!55, mark=square*, mark size=1.4pt] table[x=epoch,y=loss]{figs/curve_probe.dat};
+\addplot[cA, mark=*, mark size=1.6pt] table[x=epoch,y=loss]{figs/curve_partial1.dat};
+\addplot[cC, mark=triangle*, mark size=1.8pt] table[x=epoch,y=loss]{figs/curve_full.dat};
+\legend{随机初始化，全网, 预训练，仅线性头, 预训练，末 1 阶段, 预训练，全网}
+\end{axis}
+\begin{axis}[cp, at={(5.4cm,0)}, ymin=10, ymax=102, ytick={20,40,60,80,100}, ylabel={验证准确率（\%）}, title={(b) 验证准确率}]
+\addplot[cB, mark=diamond*, mark size=1.9pt] table[x=epoch,y=acc]{figs/curve_scratch.dat};
+\addplot[ink!55, mark=square*, mark size=1.4pt] table[x=epoch,y=acc]{figs/curve_probe.dat};
+\addplot[cA, mark=*, mark size=1.6pt] table[x=epoch,y=acc]{figs/curve_partial1.dat};
+\addplot[cC, mark=triangle*, mark size=1.8pt] table[x=epoch,y=acc]{figs/curve_full.dat};
+\end{axis}
+\node[anchor=center,inner sep=0] at (4.7,-1.32) {\pgfplotslegendfromname{strleg}};
+\end{tikzpicture}

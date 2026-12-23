@@ -1,0 +1,9 @@
+models: [resnet50]
+mode: probe
+heads: [linear]
+fractions: [1.0]
+seeds: [42]
+folds: 1
+epochs: 20
+batch_size: 32
+lr: 0.002

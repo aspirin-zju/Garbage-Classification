@@ -1,0 +1,2302 @@
+[
+  {
+    "image": "train/00_00/00001.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00003.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00009.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_00/00012.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00039.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00044.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00057.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00058.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00069.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00071.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00076.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00079.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/00_00/00082.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_00/00083.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_00/00085.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_00/00096.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_00/00098.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_00/00099.jpg",
+    "label": "Plastic Bottle",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_01/00001.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00002.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00003.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00020.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00023.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00024.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00028.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00029.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00033.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00041.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00046.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00056.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00075.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00079.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00084.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00085.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_01/00087.jpg",
+    "label": "Hats",
+    "prediction": "Hats"
+  },
+  {
+    "image": "train/00_02/00013.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00019.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00033.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00038.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00043.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00046.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00047.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00050.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00061.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00062.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00064.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00065.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00066.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00073.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00083.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00087.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00095.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_02/00098.jpg",
+    "label": "Newspaper",
+    "prediction": "Newspaper"
+  },
+  {
+    "image": "train/00_03/00001.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00003.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00006.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00019.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00022.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00029.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00031.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00035.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00045.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00051.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00054.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00058.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00060.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00064.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00065.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00076.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_03/00100.jpg",
+    "label": "Cans",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/00_04/00006.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00007.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00015.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00026.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00034.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00035.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00040.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00042.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00046.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00053.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00055.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00056.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00059.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00076.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00079.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00097.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_04/00099.jpg",
+    "label": "Glassware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_05/00016.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00017.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00027.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00034.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00041.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00044.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00054.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00060.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00066.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_05/00067.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00077.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00078.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00082.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00086.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00088.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00090.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00096.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_05/00099.jpg",
+    "label": "Glass Bottle",
+    "prediction": "Glass Bottle"
+  },
+  {
+    "image": "train/00_06/00012.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00015.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00020.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00023.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00025.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00029.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00045.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00046.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00049.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00052.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00060.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00077.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00082.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00088.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00095.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00098.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00099.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_06/00100.jpg",
+    "label": "Cardboard",
+    "prediction": "Cardboard"
+  },
+  {
+    "image": "train/00_07/00020.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00022.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00024.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00027.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00031.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00035.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00037.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00048.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00052.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00056.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00058.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00060.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00072.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00083.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00090.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00091.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_07/00095.jpg",
+    "label": "Basketball",
+    "prediction": "Basketball"
+  },
+  {
+    "image": "train/00_08/00002.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00006.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00009.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00012.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00021.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00023.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00025.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00045.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00057.jpg",
+    "label": "Paper",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_08/00066.jpg",
+    "label": "Paper",
+    "prediction": "Plastic Bottle"
+  },
+  {
+    "image": "train/00_08/00071.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00079.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00084.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00086.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00088.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00092.jpg",
+    "label": "Paper",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/00_08/00094.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_08/00097.jpg",
+    "label": "Paper",
+    "prediction": "Paper"
+  },
+  {
+    "image": "train/00_09/00003.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00004.jpg",
+    "label": "Metalware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_09/00005.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00013.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00026.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00036.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00038.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00040.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00041.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00042.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00045.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00046.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00050.jpg",
+    "label": "Metalware",
+    "prediction": "Glassware"
+  },
+  {
+    "image": "train/00_09/00051.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00074.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00076.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00079.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/00_09/00082.jpg",
+    "label": "Metalware",
+    "prediction": "Metalware"
+  },
+  {
+    "image": "train/01_00/00004.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00006.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00011.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00013.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00014.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00016.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00028.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00029.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00033.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00035.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00040.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00041.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00059.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00070.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00071.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00082.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00089.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_00/00100.jpg",
+    "label": "Disposable Chopsticks",
+    "prediction": "Disposable Chopsticks"
+  },
+  {
+    "image": "train/01_01/00007.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00008.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00021.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00024.jpg",
+    "label": "Lighter",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/01_01/00034.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00038.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00050.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00061.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00062.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00064.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00066.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00068.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00069.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00070.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00074.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00075.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00079.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_01/00098.jpg",
+    "label": "Lighter",
+    "prediction": "Lighter"
+  },
+  {
+    "image": "train/01_02/00005.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00023.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00024.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00027.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00030.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00033.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00042.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00062.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00066.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00070.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00071.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00072.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00075.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00082.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00091.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00093.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00095.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_02/00100.jpg",
+    "label": "Broom",
+    "prediction": "Broom"
+  },
+  {
+    "image": "train/01_03/00003.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00004.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00012.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00013.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00017.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00028.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00041.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00046.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00051.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00060.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00062.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00068.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00071.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00077.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00087.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00093.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00094.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_03/00097.jpg",
+    "label": "Old Mirror",
+    "prediction": "Old Mirror"
+  },
+  {
+    "image": "train/01_04/00015.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00029.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00030.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00031.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00034.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00035.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00040.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00041.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00044.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00046.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00055.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00064.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00071.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00077.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00085.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00086.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00087.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_04/00099.jpg",
+    "label": "Toothbrush",
+    "prediction": "Toothbrush"
+  },
+  {
+    "image": "train/01_05/00004.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00006.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00009.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00010.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00014.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00019.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00023.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00026.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00028.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00031.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00050.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00060.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00066.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00082.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00094.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00095.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_05/00098.jpg",
+    "label": "Dirty Cloth",
+    "prediction": "Dirty Cloth"
+  },
+  {
+    "image": "train/01_06/00007.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00009.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00011.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00013.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00020.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00021.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00026.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00046.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00055.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00056.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00061.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00069.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00074.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00075.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00079.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00085.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00092.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_06/00093.jpg",
+    "label": "Seashell",
+    "prediction": "Seashell"
+  },
+  {
+    "image": "train/01_07/00011.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00015.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00022.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00029.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00032.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00033.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00039.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00041.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00044.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00045.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00056.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00057.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00069.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00070.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00074.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00082.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00083.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/01_07/00090.jpg",
+    "label": "Ceramic Bowl",
+    "prediction": "Ceramic Bowl"
+  },
+  {
+    "image": "train/02_00/00002.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00003.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00005.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00010.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00013.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00015.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00016.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00022.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00025.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00041.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00044.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00045.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00058.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00060.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00066.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00076.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00087.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_00/00099.jpg",
+    "label": "Paint bucket",
+    "prediction": "Paint bucket"
+  },
+  {
+    "image": "train/02_01/00009.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00010.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00011.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00021.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00025.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00027.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00032.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00039.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00041.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00042.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00043.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00044.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00046.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00058.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00059.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00062.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00063.jpg",
+    "label": "Battery",
+    "prediction": "Battery"
+  },
+  {
+    "image": "train/02_01/00100.jpg",
+    "label": "Battery",
+    "prediction": "Cans"
+  },
+  {
+    "image": "train/02_02/00001.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00006.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00010.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00012.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00022.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00024.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00026.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00027.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00037.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00038.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00046.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00067.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00068.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00075.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00076.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00078.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_02/00093.jpg",
+    "label": "Fluorescent lamp",
+    "prediction": "Fluorescent lamp"
+  },
+  {
+    "image": "train/02_03/00001.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00006.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00011.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00014.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00025.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00027.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00028.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00030.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00060.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00064.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00067.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00069.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00074.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00079.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00084.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/02_03/00089.jpg",
+    "label": "Tablet capsules",
+    "prediction": "Tablet capsules"
+  },
+  {
+    "image": "train/03_00/00016.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00017.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00019.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00025.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00031.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00034.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00036.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00041.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00044.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00046.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00058.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00069.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00070.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00071.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00080.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00082.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00095.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_00/00097.jpg",
+    "label": "Orange Peel",
+    "prediction": "Orange Peel"
+  },
+  {
+    "image": "train/03_01/00001.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00006.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00011.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00015.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00020.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00030.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00036.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00040.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00045.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00050.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00055.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00068.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00079.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00081.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00082.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00085.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00088.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_01/00095.jpg",
+    "label": "Vegetable Leaf",
+    "prediction": "Vegetable Leaf"
+  },
+  {
+    "image": "train/03_02/00007.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00008.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00009.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00013.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00015.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00020.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00021.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00025.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00032.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00035.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00058.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00067.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00073.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00076.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00080.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00092.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00094.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00097.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_02/00100.jpg",
+    "label": "Eggshell",
+    "prediction": "Eggshell"
+  },
+  {
+    "image": "train/03_03/00004.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00005.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00006.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00028.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00030.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00031.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00034.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00035.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00044.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00050.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00051.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00065.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00070.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00074.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00083.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00094.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  },
+  {
+    "image": "train/03_03/00099.jpg",
+    "label": "Banana Peel",
+    "prediction": "Banana Peel"
+  }
+]

@@ -1,0 +1,13 @@
+﻿model,image,seed,fold,label,prediction,method,grid_side,file
+mobilenet_v2,train/00_00/00089.jpg,2026,3,Plastic Bottle,Glass Bottle,grad_cam,7,attention_0_0.png
+mobilenet_v2,train/00_05/00030.jpg,2026,1,Glass Bottle,Glass Bottle,grad_cam,7,attention_1_0.png
+mobilenet_v2,train/03_02/00020.jpg,2026,1,Eggshell,Eggshell,grad_cam,7,attention_2_0.png
+resnet50,train/00_00/00089.jpg,2026,3,Plastic Bottle,Plastic Bottle,grad_cam,7,attention_0_1.png
+resnet50,train/00_05/00030.jpg,2026,1,Glass Bottle,Glass Bottle,grad_cam,7,attention_1_1.png
+resnet50,train/03_02/00020.jpg,2026,1,Eggshell,Eggshell,grad_cam,7,attention_2_1.png
+vit_b_16,train/00_00/00089.jpg,2026,3,Plastic Bottle,Glass Bottle,rollout,14,attention_0_2.png
+vit_b_16,train/00_05/00030.jpg,2026,1,Glass Bottle,Glass Bottle,rollout,14,attention_1_2.png
+vit_b_16,train/03_02/00020.jpg,2026,1,Eggshell,Eggshell,rollout,14,attention_2_2.png
+dinov2_s14,train/00_00/00089.jpg,2026,3,Plastic Bottle,Glass Bottle,rollout,16,attention_0_3.png
+dinov2_s14,train/00_05/00030.jpg,2026,1,Glass Bottle,Glass Bottle,rollout,16,attention_1_3.png
+dinov2_s14,train/03_02/00020.jpg,2026,1,Eggshell,Eggshell,rollout,16,attention_2_3.png

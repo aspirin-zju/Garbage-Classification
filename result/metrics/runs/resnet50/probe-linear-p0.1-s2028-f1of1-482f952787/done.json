@@ -1,0 +1,8 @@
+{
+  "best_epoch": 14,
+  "val": {
+    "correct": 114,
+    "total": 130,
+    "accuracy": 0.8769230769230769
+  }
+}

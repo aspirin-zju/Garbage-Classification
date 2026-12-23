@@ -1,0 +1,64 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Environments and packaging
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Training artifacts and temporary outputs
+*.log
+*.tmp
+*.partial
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+runs/
+wandb/
+tensorboard/
+/result/features/
+/result/checkpoints/pretrained/
+/result/smoke/
+/result_new/
+!/result/metrics/runs/
+
+# Keep the small, released inference head and its pointer
+!/result/checkpoints/dinov2_s14/probe-linear-p1-s42-f1of1-684284bfb8/best.pt
+!/result/checkpoints/latest.txt
+
+# LaTeX build intermediates
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.out
+*.lof
+*.lot

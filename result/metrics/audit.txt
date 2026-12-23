@@ -1,0 +1,128 @@
+== 折外准确率
+mobilenet_v2 [2197, 2203, 2212] 95.29 ± 0.33
+resnet18 [2167, 2142, 2167] 93.33 ± 0.62
+resnet50 [2227, 2233, 2228] 96.38 ± 0.14
+efficientnet_b0 [2235, 2224, 2209] 96.09 ± 0.56
+vit_b_16 [2231, 2211, 2227] 96.11 ± 0.46
+dinov2_s14 [2265, 2250, 2245] 97.42 ± 0.45
+== MobileNetV2 vs DINOv2 配对
+2026 纠错 97 新增 29 p=9.2e-10
+2027 纠错 86 新增 39 p=3.2e-05
+2028 纠错 74 新增 41 p=2.7e-03
+== 逐类错误数（三个种子合计）
+Plastic Bottle            58  42
+Paper                     58  23
+Metalware                 37  24
+Glassware                 34  23
+Cardboard                 23  13
+Cans                      21   6
+Disposable Chopsticks     15   3
+Lighter                   14   5
+Battery                   10   5
+Toothbrush                10   3
+Eggshell                   9   5
+Glass Bottle               8   5
+Old Mirror                 5   0
+Paint bucket               5   0
+Ceramic Bowl               5   7
+Dirty Cloth                3   3
+Orange Peel                3   2
+Hats                       3   6
+Newspaper                  3   0
+Fluorescent lamp           1   1
+Tablet capsules            1   1
+Basketball                 1   0
+mobilenet_v2 五个材质类错误 210/327，错误率 15.62%；其余类 2.09%；五类内部互混 143 无序类别对 [(('Glassware', 'Plastic Bottle'), 35), (('Cardboard', 'Paper'), 33), (('Paper', 'Plastic Bottle'), 22), (('Metalware', 'Plastic Bottle'), 16), (('Metalware', 'Paper'), 15)]
+dinov2_s14 五个材质类错误 125/179，错误率 9.30%；其余类 0.97%；五类内部互混 104 无序类别对 [(('Glassware', 'Plastic Bottle'), 22), (('Cardboard', 'Paper'), 19), (('Glassware', 'Metalware'), 19), (('Metalware', 'Plastic Bottle'), 17), (('Paper', 'Plastic Bottle'), 15)]
+== 公开验证：最佳轮与末轮口径（%）
+mobilenet_v2 0.05 best 73.08 last 71.03 末轮训练损失 0.0744
+mobilenet_v2 0.1 best 81.54 last 80.51 末轮训练损失 0.0490
+mobilenet_v2 0.25 best 89.74 last 89.74 末轮训练损失 0.0285
+mobilenet_v2 0.5 best 93.33 last 93.08 末轮训练损失 0.0179
+mobilenet_v2 0.75 best 94.36 last 93.59 末轮训练损失 0.0127
+mobilenet_v2 1.0 best 95.64 last 95.38 末轮训练损失 0.0096
+resnet50 0.05 best 78.46 last 77.69 末轮训练损失 0.0686
+resnet50 0.1 best 86.15 last 85.38 末轮训练损失 0.0404
+resnet50 0.25 best 93.08 last 93.08 末轮训练损失 0.0201
+resnet50 0.5 best 97.18 last 97.18 末轮训练损失 0.0109
+resnet50 0.75 best 97.69 last 97.44 末轮训练损失 0.0072
+resnet50 1.0 best 97.95 last 97.69 末轮训练损失 0.0052
+vit_b_16 0.05 best 75.13 last 74.62 末轮训练损失 0.0133
+vit_b_16 0.1 best 83.33 last 82.82 末轮训练损失 0.0125
+vit_b_16 0.25 best 91.03 last 91.03 末轮训练损失 0.0076
+vit_b_16 0.5 best 93.85 last 93.85 末轮训练损失 0.0046
+vit_b_16 0.75 best 96.15 last 96.15 末轮训练损失 0.0033
+vit_b_16 1.0 best 97.18 last 97.18 末轮训练损失 0.0024
+dinov2_s14 0.05 best 85.64 last 85.38 末轮训练损失 0.0027
+dinov2_s14 0.1 best 90.00 last 88.97 末轮训练损失 0.0036
+dinov2_s14 0.25 best 95.90 last 95.64 末轮训练损失 0.0028
+dinov2_s14 0.5 best 97.44 last 96.92 末轮训练损失 0.0017
+dinov2_s14 0.75 best 97.18 last 97.18 末轮训练损失 0.0013
+dinov2_s14 1.0 best 97.69 last 97.44 末轮训练损失 0.0010
+== ResNet-18 训练策略
+partial1 相对 probe 多对/多错 5 0 p=0.062
+full 相对 probe 多对/多错 5 1 p=0.219
+scratch 相对 probe 多对/多错 2 16 p=0.001
+== 近重复：24x24 RGB 归一化相关系数，含水平镜像
+阈值 0.95: 训练集内有近重复 348 张，验证图在训练集中有近重复 22/130
+  mobilenet_v2     有近重复 99.78  剔除后 94.64 ± 0.32  n=[301, 275, 304]
+  resnet18         有近重复 99.43  剔除后 92.44 ± 0.64  n=[301, 275, 304]
+  resnet50         有近重复 99.89  剔除后 95.87 ± 0.17  n=[301, 275, 304]
+  efficientnet_b0  有近重复 100.00  剔除后 95.53 ± 0.66  n=[301, 275, 304]
+  vit_b_16         有近重复 100.00  剔除后 95.55 ± 0.49  n=[301, 275, 304]
+  dinov2_s14       有近重复 99.33  剔除后 97.15 ± 0.50  n=[301, 275, 304]
+阈值 0.98: 训练集内有近重复 225 张，验证图在训练集中有近重复 17/130
+  mobilenet_v2     有近重复 99.66  剔除后 94.90 ± 0.31  n=[197, 176, 198]
+  resnet18         有近重复 99.64  剔除后 92.76 ± 0.62  n=[197, 176, 198]
+  resnet50         有近重复 100.00  剔除后 96.06 ± 0.17  n=[197, 176, 198]
+  efficientnet_b0  有近重复 100.00  剔除后 95.74 ± 0.62  n=[197, 176, 198]
+  vit_b_16         有近重复 100.00  剔除后 95.76 ± 0.47  n=[197, 176, 198]
+  dinov2_s14       有近重复 99.83  剔除后 97.21 ± 0.51  n=[197, 176, 198]
+阈值 0.99: 训练集内有近重复 171 张，验证图在训练集中有近重复 11/130
+  mobilenet_v2     有近重复 99.78  剔除后 94.99 ± 0.33  n=[153, 136, 149]
+  resnet18         有近重复 99.75  剔除后 92.90 ± 0.61  n=[153, 136, 149]
+  resnet50         有近重复 100.00  剔除后 96.14 ± 0.16  n=[153, 136, 149]
+  efficientnet_b0  有近重复 100.00  剔除后 95.83 ± 0.60  n=[153, 136, 149]
+  vit_b_16         有近重复 100.00  剔除后 95.85 ± 0.47  n=[153, 136, 149]
+  dinov2_s14       有近重复 99.78  剔除后 97.26 ± 0.50  n=[153, 136, 149]
+== 宏平均指标；验证集与折外的差（均为五折实验）
+mobilenet_v2 P/R/F1 95.27 ± 0.35 95.31 ± 0.33 95.26 ± 0.34 | 验证 94.82 ± 0.32
+resnet18 P/R/F1 93.32 ± 0.62 93.36 ± 0.62 93.29 ± 0.64 | 验证 93.13 ± 0.18
+resnet50 P/R/F1 96.40 ± 0.13 96.40 ± 0.14 96.38 ± 0.13 | 验证 97.90 ± 0.09
+efficientnet_b0 P/R/F1 96.09 ± 0.53 96.12 ± 0.57 96.07 ± 0.56 | 验证 97.49 ± 0.36
+vit_b_16 P/R/F1 96.13 ± 0.48 96.13 ± 0.46 96.11 ± 0.47 | 验证 96.36 ± 0.39
+dinov2_s14 P/R/F1 97.45 ± 0.45 97.44 ± 0.45 97.43 ± 0.45 | 验证 97.59 ± 0.47
+== DINOv2 分类头（折外）
+linear 97.42 ± 0.45
+mlp 97.81 ± 0.09
+knn 97.10 ± 0.28
+ridge 96.97 ± 0.11
+svm 96.02 ± 0.38
+== 硬投票（平票时取 DINOv2 的预测）与错误重合度
+['mobilenet_v2', 'resnet18', 'resnet50', 'efficientnet_b0', 'vit_b_16', 'dinov2_s14'] 97.68 ± 0.15
+['resnet50', 'vit_b_16', 'dinov2_s14'] 97.77 ± 0.11
+['mobilenet_v2', 'resnet18', 'dinov2_s14'] 97.26 ± 0.26
+与 DINOv2 错误的 Jaccard: {'mobilenet_v2': 0.16, 'resnet18': 0.13, 'resnet50': 0.24, 'efficientnet_b0': 0.2, 'vit_b_16': 0.17, 'dinov2_s14': 1.0}
+至少一个模型正确: 99.64%  MobileNetV2 或 DINOv2 正确: 98.99%
+== 核对绘图数据
+类别顺序 ['Paper', 'Plastic Bottle', 'Metalware', 'Glassware', 'Cardboard', 'Cans', 'Lighter', 'Battery', 'Disposable Chopsticks', 'Toothbrush', 'Eggshell', 'Glass Bottle', 'Ceramic Bowl', 'Paint bucket', 'Hats', 'Tablet capsules', 'Dirty Cloth', 'Newspaper', 'Old Mirror', 'Orange Peel', 'Fluorescent lamp', 'Seashell', 'Basketball', 'Broom', 'Banana Peel', 'Vegetable Leaf']
+mobilenet_v2 [58, 58, 37, 34, 23, 21, 14, 10, 15, 10, 9, 8, 5, 5, 3, 1, 3, 3, 5, 3, 1, 0, 1, 0, 0, 0]
+resnet18 [80, 41, 64, 64, 23, 24, 31, 20, 15, 31, 15, 11, 8, 10, 6, 6, 3, 5, 1, 3, 1, 0, 0, 1, 0, 0]
+resnet50 [52, 44, 27, 19, 29, 10, 10, 7, 7, 6, 1, 3, 7, 6, 7, 6, 3, 2, 1, 3, 1, 0, 0, 0, 0, 0]
+efficientnet_b0 [49, 51, 37, 25, 23, 15, 5, 11, 10, 4, 8, 6, 5, 8, 3, 2, 0, 1, 1, 0, 3, 4, 0, 0, 0, 0]
+vit_b_16 [49, 47, 24, 30, 17, 9, 7, 14, 10, 6, 10, 8, 5, 5, 8, 3, 6, 7, 3, 0, 0, 0, 2, 0, 0, 0]
+dinov2_s14 [23, 42, 24, 23, 13, 6, 5, 5, 3, 3, 5, 5, 7, 0, 6, 1, 3, 0, 0, 2, 1, 2, 0, 0, 0, 0]
+mobilenet_v2 [[0, 18, 16, 9, 2, 13], [4, 0, 1, 10, 17, 26], [19, 4, 0, 9, 0, 2], [7, 5, 4, 0, 0, 21], [1, 16, 0, 1, 0, 5], [3, 11, 12, 3, 5, 83]]
+dinov2_s14 [[0, 11, 13, 7, 1, 10], [4, 0, 0, 5, 7, 7], [9, 0, 0, 13, 0, 1], [10, 4, 6, 0, 2, 2], [0, 12, 0, 0, 0, 1], [6, 5, 3, 5, 2, 33]]
+00_08/00008 {'mobilenet_v2': ['Cardboard', 'Cardboard', 'Cardboard'], 'resnet18': ['Cardboard', 'Cardboard', 'Cardboard'], 'resnet50': ['Cardboard', 'Cardboard', 'Cardboard'], 'efficientnet_b0': ['Cardboard', 'Cardboard', 'Cardboard'], 'vit_b_16': ['Cardboard', 'Cardboard', 'Cardboard'], 'dinov2_s14': ['Paper', 'Paper', 'Paper']}
+00_08/00014 {'mobilenet_v2': ['Paper', 'Paper', 'Paper'], 'resnet18': ['Paper', 'Paper', 'Paper'], 'resnet50': ['Paper', 'Paper', 'Paper'], 'efficientnet_b0': ['Paper', 'Paper', 'Paper'], 'vit_b_16': ['Paper', 'Paper', 'Paper'], 'dinov2_s14': ['Cardboard', 'Cardboard', 'Cardboard']}
+00_06/00084 {'mobilenet_v2': ['Paper', 'Plastic Bottle', 'Paper'], 'resnet18': ['Paper', 'Paper', 'Paper'], 'resnet50': ['Paper', 'Paper', 'Paper'], 'efficientnet_b0': ['Paper', 'Paper', 'Paper'], 'vit_b_16': ['Paper', 'Paper', 'Paper'], 'dinov2_s14': ['Paper', 'Paper', 'Paper']}
+00_00/00089 {'mobilenet_v2': ['Glass Bottle', 'Glass Bottle', 'Glass Bottle'], 'resnet18': ['Plastic Bottle', 'Glass Bottle', 'Glass Bottle'], 'resnet50': ['Plastic Bottle', 'Glass Bottle', 'Glass Bottle'], 'efficientnet_b0': ['Glass Bottle', 'Glass Bottle', 'Glass Bottle'], 'vit_b_16': ['Glass Bottle', 'Glass Bottle', 'Glass Bottle'], 'dinov2_s14': ['Glass Bottle', 'Glass Bottle', 'Glass Bottle']}
+00_08/00099 {'mobilenet_v2': ['Cans', 'Cardboard', 'Cardboard'], 'resnet18': ['Lighter', 'Cans', 'Cans'], 'resnet50': ['Cans', 'Cans', 'Cans'], 'efficientnet_b0': ['Cans', 'Cans', 'Cans'], 'vit_b_16': ['Plastic Bottle', 'Plastic Bottle', 'Plastic Bottle'], 'dinov2_s14': ['Cans', 'Cans', 'Metalware']}
+00_06/00027 {'mobilenet_v2': ['Paper', 'Paper', 'Paper'], 'resnet18': ['Lighter', 'Paper', 'Paper'], 'resnet50': ['Paper', 'Paper', 'Paper'], 'efficientnet_b0': ['Paper', 'Paper', 'Paper'], 'vit_b_16': ['Paper', 'Paper', 'Paper'], 'dinov2_s14': ['Paper', 'Paper', 'Newspaper']}
+近重复对 158 其中镜像 75
+mobilenet_v2 同大类错误 220 大类正确率 98.45799106499496 玻璃制品和玻璃瓶互混 5
+dinov2_s14 同大类错误 137 大类正确率 99.39472546476438 玻璃制品和玻璃瓶互混 1
+监督骨干交并比范围 0.26161790017211706 0.3882978723404255
+每类样本数 Counter({'Eggshell': 95, 'Plastic Bottle': 90, 'Cardboard': 90, 'Paper': 90, 'Metalware': 90, 'Lighter': 90, 'Broom': 90, 'Toothbrush': 90, 'Ceramic Bowl': 90, 'Battery': 90, 'Vegetable Leaf': 90, 'Newspaper': 89, 'Glass Bottle': 89, 'Disposable Chopsticks': 89, 'Old Mirror': 89, 'Seashell': 89, 'Paint bucket': 89, 'Orange Peel': 89, 'Hats': 88, 'Glassware': 88, 'Dirty Cloth': 88, 'Banana Peel': 88, 'Basketball': 87, 'Fluorescent lamp': 87, 'Cans': 86, 'Tablet capsules': 83})
+核查配置数 234

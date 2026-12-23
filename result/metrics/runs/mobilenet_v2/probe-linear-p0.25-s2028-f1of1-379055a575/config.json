@@ -1,0 +1,20 @@
+{
+  "model": "mobilenet_v2",
+  "mode": "probe",
+  "depth": 1,
+  "head": "linear",
+  "fraction": 0.25,
+  "seed": 2028,
+  "folds": 1,
+  "fold": 1,
+  "epochs": 20,
+  "batch_size": 32,
+  "accum": 1,
+  "lr": 0.002,
+  "backbone_lr": 0.0001,
+  "amp": false,
+  "smoke": false,
+  "dataset_hash": "4052feafae0f0dcf697debcb238f5584b3dbcc55c027d57402db541ada6b6dab",
+  "weights_hash": "7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f",
+  "device": "cuda"
+}

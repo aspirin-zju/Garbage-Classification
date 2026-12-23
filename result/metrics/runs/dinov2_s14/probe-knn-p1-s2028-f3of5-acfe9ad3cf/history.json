@@ -1,0 +1,11 @@
+[
+  {
+    "epoch": 1,
+    "loss": null,
+    "val": {
+      "correct": 123,
+      "total": 130,
+      "accuracy": 0.9461538461538461
+    }
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "model": "vit_b_16",
+  "mode": "probe",
+  "depth": 1,
+  "head": "linear",
+  "fraction": 1.0,
+  "seed": 2027,
+  "folds": 1,
+  "fold": 1,
+  "epochs": 20,
+  "batch_size": 32,
+  "accum": 1,
+  "lr": 0.002,
+  "backbone_lr": 0.0001,
+  "amp": false,
+  "smoke": false,
+  "dataset_hash": "4052feafae0f0dcf697debcb238f5584b3dbcc55c027d57402db541ada6b6dab",
+  "weights_hash": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+  "device": "cuda"
+}

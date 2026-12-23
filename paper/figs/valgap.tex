@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+\useasboundingbox (0,-.72) rectangle (8.35,3.75);
+\begin{axis}[paperaxis, at={(2.1cm,0)}, anchor=south west, width=6.25cm, height=3.3cm, xmin=92.6, xmax=99, ymin=.4, ymax=6.6, y dir=reverse, ytick={1,...,6},
+ yticklabels={DINOv2-S/14,ResNet-50,ViT-B/16,EfficientNet-B0,MobileNetV2,ResNet-18}, ymajorgrids=false, xmajorgrids, xlabel={准确率（\%）}, clip=false,
+ legend style={at={(1,1.02)},anchor=south east,legend columns=2,column sep=5pt}]
+\foreach \y/\a/\b in {1/97.420/97.590,2/96.383/97.897,3/96.109/96.359,4/96.095/97.487,5/95.288/94.821,6/93.328/93.128}
+ {\edef\t{\noexpand\draw[ink!35,line width=1.2pt] (axis cs:\a,\y)--(axis cs:\b,\y);}\t}
+\addplot[only marks,mark=*,mark size=2.2pt,cA] coordinates {(97.420,1)(96.383,2)(96.109,3)(96.095,4)(95.288,5)(93.328,6)};
+\addplot[only marks,mark=*,mark size=2.0pt,draw=cB,fill=white,line width=1pt] coordinates {(97.590,1)(97.897,2)(96.359,3)(97.487,4)(94.821,5)(93.128,6)};
+\legend{折外,公开验证}
+\node[font=\scriptsize,anchor=west,inner sep=5pt] at (axis cs:97.897,2) {$+1.51$};
+\node[font=\scriptsize,anchor=west,inner sep=5pt] at (axis cs:97.487,4) {$+1.39$};
+\end{axis}
+\end{tikzpicture}

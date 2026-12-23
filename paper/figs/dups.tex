@@ -1,0 +1,11 @@
+% 四对图片，每图 0.98 cm
+\begin{tikzpicture}[font=\scriptsize]
+\useasboundingbox (0,-1.75) rectangle (8.35,0);
+\newcommand{\du}[5]{\node[anchor=north west,inner sep=0] at ({2.13*#1},0) {\includegraphics[width=.96cm]{images/#2.jpg}};
+ \node[anchor=north west,inner sep=0] at ({2.13*#1+1.0},0) {\includegraphics[width=.96cm]{images/#3.jpg}};
+ \node[anchor=north,inner sep=0] at ({2.13*#1+.98},-1.06) {#4};\node[anchor=north,inner sep=0] at ({2.13*#1+.98},-1.42) {#5};}
+\du0{train-00_01-00005}{val-00_01-00010}{训练 / 验证}{重新压缩}
+\du1{train-02_02-00068}{val-02_02-00065}{训练 / 验证}{镜像}
+\du2{train-00_03-00051}{train-00_03-00052}{训练 / 训练}{镜像}
+\du3{train-01_04-00023}{train-01_04-00024}{训练 / 训练}{镜像}
+\end{tikzpicture}

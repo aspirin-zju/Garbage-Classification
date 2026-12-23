@@ -1,0 +1,1 @@
+dinov2_s14/probe-linear-p1-s42-f1of1-684284bfb8/best.pt
