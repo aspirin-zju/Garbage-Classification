@@ -1,0 +1,12 @@
+\begin{tikzpicture}[font=\scriptsize]
+\useasboundingbox (0,-4.89) rectangle (8.35,.72);
+\foreach \x/\t in {0/原图,1/MobileNetV2,2/ResNet-50,3/ViT-B/16,4/DINOv2}
+ \node[anchor=south,inner sep=0] at ({1.36+1.565*\x},.1) {\t};
+\node[anchor=south,inner sep=0,text=ink!65] at (3.71,.45) {Grad-CAM};
+\node[anchor=south,inner sep=0,text=ink!65] at (6.84,.45) {Attention Rollout};
+\foreach \r/\f/\t in {0/00_00-00089/塑料瓶,1/00_05-00030/玻璃瓶,2/03_02-00020/蛋壳}{
+ \node[anchor=center,rotate=90,inner sep=0] at (.3,{-1.59*\r-.74}) {\t};
+ \node[anchor=north west,inner sep=0] at (.61,{-1.59*\r}) {\includegraphics[width=1.48cm,height=1.48cm]{images/\f.jpg}};
+ \foreach \c in {0,1,2,3} {
+ \node[anchor=north west,inner sep=0] at ({2.175+1.565*\c},{-1.59*\r}) {\includegraphics[width=1.48cm,height=1.48cm]{figures/attention_\r_\c.png}};}}
+\end{tikzpicture}
