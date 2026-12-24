@@ -1,0 +1,42 @@
+% 六列网格：列宽 2.4 cm，列距 0.6 cm，总宽 17.4 cm
+\begin{tikzpicture}[font=\footnotesize, >={Stealth[length=1.6mm]},
+  box/.style={draw=ink!50, rounded corners=1.2pt, fill=white, align=center, inner sep=0pt, minimum width=2.37cm, minimum height=1.12cm, line width=.5pt},
+  src/.style={box, fill=ink!6}, res/.style={box, fill=cA!12, draw=cA!75}, valn/.style={box, fill=cB!12, draw=cB!85},
+  flow/.style={->, draw=ink!65, line width=.6pt}, vflow/.style={->, draw=cB, line width=.7pt},
+  ttl/.style={font=\footnotesize\bfseries, anchor=west, inner sep=0}]
+\useasboundingbox (0,-6.5) rectangle (17.4,1.2);
+\node[ttl] at (0,1.02) {(a) 分类模型};
+\node[box] (im) at (1.2,0) {}; \node at (1.2,0) {\includegraphics[width=1.0cm]{images/00_00-00089.jpg}};
+\node[box] (pre) at (4.2,0) {缩放 $224\times224$\\归一化};
+\node[src] (bb) at (7.2,0) {预训练骨干 $f_\theta$\\（冻结）};
+\node[box] (z) at (10.2,0) {特征 $\bm z\in\mathbb R^{d}$\\GAP / CLS};
+\node[res] (hd) at (13.2,0) {线性分类头\\（训练）};
+\node[box] (y) at (16.2,0) {26 类概率};
+\foreach \a/\b in {im/pre,pre/bb,bb/z,z/hd,hd/y} \draw[flow] (\a)--(\b);
+\draw[ink!18] (0,-.95)--(17.4,-.95);
+\node[ttl] at (0,-1.3) {(b) 数据划分与两种评估流程};
+\node[src] (raw) at (1.2,-4.0) {课程数据\\2{,}343 + 130 张};
+\node[src] (tr) at (4.2,-4.0) {去重\\2{,}313 + 130 张};
+\draw[flow] (raw)--(tr);
+% 五折
+\foreach \i in {0,...,4} {\draw[draw=ink!45,fill=ink!12,line width=.5pt] ({6.015+.48*\i},-2.95) rectangle +(.45,.62);}
+\draw[draw=cA!85,fill=cA!38,line width=.5pt] ({6.015+.48*3},-2.95) rectangle +(.45,.62);
+\node[font=\footnotesize,inner sep=0] at (7.2,-2.1) {重复五折（3 种子）};
+\node[font=\scriptsize,inner sep=0] at (7.2,-3.16) {四折训练，一折留出};
+\node[box] (s1) at (10.2,-2.64) {训练 20 轮\\选取最佳轮次};
+\node[box] (h1) at (13.2,-2.64) {预测留出折\\合并五折};
+\node[res] (o1) at (16.2,-2.64) {折外准确率\\\scriptsize 表\,\ref{tab:main}，图\,\ref{fig:heat}--\ref{fig:cases}};
+% 子集
+\foreach \w/\k in {2.37/8,1.78/14,1.18/21,.59/30,.24/40,.12/52} \draw[draw=ink!50,fill=ink!\k,line width=.5pt] (6.015,-5.67) rectangle +(\w,.62);
+\node[font=\footnotesize,inner sep=0] at (7.2,-4.82) {嵌套子集（3 种子）};
+\node[font=\scriptsize,inner sep=0] at (7.2,-5.89) {5\% $\subset$ 10\% $\subset\cdots\subset$ 100\%};
+\node[box] (s2) at (10.2,-5.36) {训练 20 轮\\选取最佳轮次};
+\node[box] (h2) at (13.2,-5.36) {读取该轮次的\\验证成绩};
+\node[res] (o2) at (16.2,-5.36) {公开验证准确率\\\scriptsize 图\,\ref{fig:budget}，表\,\ref{tab:strategy}};
+\foreach \s/\h/\o/\y in {s1/h1/o1/-2.64,s2/h2/o2/-5.36} {\draw[flow] (8.42,\y)--(\s); \draw[flow] (\s)--(\h); \draw[flow] (\h)--(\o);
+ \draw[flow] (tr.east)--(5.7,-4.0)|-(5.98,\y);}
+\node[valn] (v) at (10.2,-4.0) {公开验证集\\130 张};
+\draw[vflow] (v)--(s1); \draw[vflow] (v)--(s2);
+\node[font=\footnotesize,text=cB!70!black,anchor=west,align=left,inner sep=0] at (12.02,-4.0) {只用于选取轮次与读取成绩，不参与训练};
+\node[font=\scriptsize,text=ink!75,anchor=west,inner sep=0] at (0,-6.4) {灰色：数据与冻结部分\quad 蓝色：可训练部分与评估结果\quad 橙色：公开验证集};
+\end{tikzpicture}

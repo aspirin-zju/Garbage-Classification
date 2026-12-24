@@ -1,0 +1,28 @@
+% 三个绘图区均宽 4.6 cm、高 4.0 cm
+\begin{tikzpicture}
+\useasboundingbox (0,-1.6) rectangle (17.4,4.55);
+\pgfplotsset{panel/.style={paperaxis, anchor=south west, width=4.6cm, height=4.0cm, title style={at={(0,1)},anchor=south west,xshift=-2pt}},
+ budgetx/.style={xmin=90, xmax=2700, xtick={105,234,573,1155,2313}, xticklabels={105,234,573,1155,2313}, xlabel={训练原图数（对数轴）}}}
+\begin{axis}[panel, xmode=log, budgetx, name=A, at={(1.05cm,0)}, ymin=70, ymax=100, ylabel={公开验证准确率（\%）}, title={(a) 四种冻结骨干},
+ every axis plot/.append style={line width=1pt, /pgfplots/error bars/y dir=both, /pgfplots/error bars/y explicit, /pgfplots/error bars/error bar style={line width=.5pt}, /pgfplots/error bars/error mark options={rotate=90,mark size=1.4pt,line width=.5pt}},
+ legend to name=modleg, legend columns=4, legend style={column sep=7pt, font=\footnotesize}]
+\addplot[cA, mark=*, mark size=1.7pt] coordinates {(105,85.641)+-(0,1.936)(234,90)+-(0,4.070)(573,95.897)+-(0,.444)(1155,97.436)+-(0,.888)(1740,97.179)+-(0,.888)(2313,97.692)+-(0,.769)};
+\addplot[cC, mark=square*, mark size=1.5pt] coordinates {(105,78.462)+-(0,2.035)(234,86.154)+-(0,2.035)(573,93.077)+-(0,2.665)(1155,97.179)+-(0,1.175)(1740,97.692)+-(0,0)(2313,97.949)+-(0,.444)};
+\addplot[cD, mark=triangle*, mark size=1.9pt] coordinates {(105,75.128)+-(0,1.175)(234,83.333)+-(0,.444)(573,91.026)+-(0,1.175)(1155,93.846)+-(0,.769)(1740,96.154)+-(0,.769)(2313,97.179)+-(0,.444)};
+\addplot[cB, mark=diamond*, mark size=2.1pt] coordinates {(105,73.077)+-(0,2.035)(234,81.538)+-(0,2.665)(573,89.744)+-(0,2.701)(1155,93.333)+-(0,1.175)(1740,94.359)+-(0,.444)(2313,95.641)+-(0,.444)};
+\legend{DINOv2-S/14, ResNet-50, ViT-B/16, MobileNetV2}
+\end{axis}
+\begin{axis}[panel, xmode=log, budgetx, at={(6.925cm,0)}, ymin=0, ymax=16, ylabel={差距（百分点）}, title={(b) DINOv2-S/14 与 MobileNetV2 之差},
+ legend style={at={(1,1)},anchor=north east}]
+\addplot[ink, line width=1pt, mark=*, mark size=1.7pt] coordinates {(105,12.564)(234,8.462)(573,6.154)(1155,4.103)(1740,2.821)(2313,2.051)};
+\addplot[ink!50, dashed, line width=.9pt, mark=o, mark options={solid}, mark size=1.7pt] coordinates {(105,14.359)(234,8.462)(573,5.897)(1155,3.846)(1740,3.590)(2313,2.051)};
+\legend{最佳轮次,第 20 轮}
+\end{axis}
+\begin{axis}[panel, at={(12.8cm,0)}, xmin=.5, xmax=20.5, xtick={1,5,10,15,20}, xlabel={训练轮次}, ymode=log, ymin=.001, ymax=6, ylabel={训练损失（对数轴）}, title={(c) 105 张图时的训练损失}]
+\addplot[cA, line width=1pt, mark=*, mark size=1.6pt, mark repeat=3] table[x=epoch,y=loss]{figs/loss105_dinov2_s14.dat};
+\addplot[cC, line width=1pt, mark=square*, mark size=1.4pt, mark repeat=3] table[x=epoch,y=loss]{figs/loss105_resnet50.dat};
+\addplot[cD, line width=1pt, mark=triangle*, mark size=1.8pt, mark repeat=3] table[x=epoch,y=loss]{figs/loss105_vit_b_16.dat};
+\addplot[cB, line width=1pt, mark=diamond*, mark size=2pt, mark repeat=3] table[x=epoch,y=loss]{figs/loss105_mobilenet_v2.dat};
+\end{axis}
+\node[anchor=center,inner sep=0] at (8.7,-1.45) {\pgfplotslegendfromname{modleg}};
+\end{tikzpicture}

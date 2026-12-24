@@ -1,0 +1,16 @@
+% 标签列 2.1 cm + 六列图片，每列 2.55 cm
+\begin{tikzpicture}[font=\footnotesize]
+\useasboundingbox (0,-4.15) rectangle (17.4,.5);
+\newcommand{\case}[6]{\node[anchor=south,inner sep=0,font=\footnotesize\bfseries] at ({3.325+2.56*#1},.12) {#2};
+ \node[anchor=north,inner sep=0] at ({3.325+2.56*#1},0) {\includegraphics[width=2.44cm,height=2.44cm]{images/#3.jpg}};
+ \node at ({3.325+2.56*#1},-2.8) {#4}; \node at ({3.325+2.56*#1},-3.33) {#5}; \node at ({3.325+2.56*#1},-3.86) {#6};}
+\case0{(a) 纠错}{00_08-00008}{纸张}{硬纸板 $\times3$}{纸张 $\times3$}
+\case1{(b) 新增错误}{00_08-00014}{纸张}{纸张 $\times3$}{硬纸板 $\times3$}
+\case2{(c) 共同错误}{00_06-00084}{硬纸板}{纸张$\times2$，塑料瓶}{纸张 $\times3$}
+\case3{(d) 共同错误}{00_00-00089}{塑料瓶}{玻璃瓶 $\times3$}{玻璃瓶 $\times3$}
+\case4{(e) 共同错误}{00_06-00027}{硬纸板}{纸张 $\times3$}{纸张$\times2$，报纸}
+\case5{(f) 共同错误}{00_08-00099}{纸张}{硬纸板$\times2$，易拉罐}{易拉罐$\times2$，金属}
+\foreach \y in {-3.065,-3.595} \draw[ink!15] (0,\y)--(17.4,\y);
+\draw[ink!60,line width=.5pt] (0,-2.535)--(17.4,-2.535); \draw[ink!60,line width=.5pt] (0,-4.12)--(17.4,-4.12);
+\node[anchor=west,inner sep=0] at (0,-2.8) {数据集标签};\node[anchor=west,inner sep=0] at (0,-3.33) {MobileNetV2};\node[anchor=west,inner sep=0] at (0,-3.86) {DINOv2-S/14};
+\end{tikzpicture}

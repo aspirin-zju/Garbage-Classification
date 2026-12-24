@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+\useasboundingbox (0,-.72) rectangle (8.35,2.6);
+\begin{axis}[paperaxis, at={(1.05cm,0)}, anchor=south west, width=7.3cm, height=2.1cm, xbar, bar shift=0pt, bar width=9pt, xmin=-52, xmax=132, ymin=.4, ymax=3.6,
+ ytick={1,2,3}, yticklabels={2028, 2027, 2026}, xtick={-50,0,50,100}, xticklabels={50,0,50,100}, xlabel={图片数（每个种子共 2{,}313 张）}, ymajorgrids=false, xmajorgrids, clip=false]
+\addplot[fill=cB, draw=none] coordinates {(-41,1)(-39,2)(-29,3)};
+\addplot[fill=cA, draw=none] coordinates {(74,1)(86,2)(97,3)};
+\draw[ink!70, line width=.5pt] (axis cs:0,.4)--(axis cs:0,3.6);
+\begin{scope}[font=\scriptsize, text=white, every node/.style={inner sep=2pt}]
+\node[anchor=west] at (axis cs:-41,1) {41};\node[anchor=west] at (axis cs:-39,2) {39};\node[anchor=west] at (axis cs:-29,3) {29};
+\node[anchor=east] at (axis cs:74,1) {74};\node[anchor=east] at (axis cs:86,2) {86};\node[anchor=east] at (axis cs:97,3) {97};
+\end{scope}
+\begin{scope}[font=\scriptsize, text=ink, every node/.style={inner sep=0pt}]
+\node[anchor=east] at (axis cs:132,1) {净增 $33$};\node[anchor=east] at (axis cs:132,2) {净增 $47$};\node[anchor=east] at (axis cs:132,3) {净增 $68$};
+\node[anchor=south east] at (axis cs:-3,3.75) {{\color{cB}\rule{5pt}{5pt}} 新增错误};\node[anchor=south west] at (axis cs:3,3.75) {{\color{cA}\rule{5pt}{5pt}} 纠错};
+\end{scope}
+\end{axis}
+\end{tikzpicture}
